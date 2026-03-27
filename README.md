@@ -1,8 +1,6 @@
 # Backpack_design_system
 to utilize the Backpack library for web application development.
 
-What you'll do
-
 Set up a development workspace, including a code editor and terminal.
 Customize a web application with a "Reservation Date" header, calendar interface, and a "continue" button.
 Execute automated tests to ensure the functionality of the developed application.
